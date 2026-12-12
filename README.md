@@ -90,27 +90,6 @@ Keep the controller still in its shared neutral, no-instrument posture during th
 
 The physical button cycles through the integrated instruments in this order: **Violin → Harp → Drums**. See [`docs/controls.md`](docs/controls.md) for the current gesture mapping and [`docs/hardware.md`](docs/hardware.md) for wiring details.
 
-## Repository structure
-
-```text
-AeroSynth-V1/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── src/
-│   ├── AeroSynth_V1.py
-│   └── instruments/
-├── firmware/
-│   └── esp32/
-├── tests/
-│   ├── instruments/
-│   ├── diagnostics/
-│   ├── calibration/
-│   └── data/
-├── assets/
-└── docs/
-```
-
 ## Development roadmap
 
 AeroSynth V1 is still under development. Current and potential next steps include:
