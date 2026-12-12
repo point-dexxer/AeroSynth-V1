@@ -1,0 +1,9 @@
+# Core AeroSynth V1 Python application
+numpy
+pyserial
+ahrs
+pyfluidsynth
+
+# Optional: install only if using the MPU6050 attitude viewer / calibration GUI
+# PySide6
+# pyqtgraph
