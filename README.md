@@ -40,16 +40,16 @@ The current hardware setup uses:
 -   Suitable power supply and wiring
 
 ### Reference Pin Connections
-
-  Signal                ESP32 pin
-  ------------------- -----------
-  MPU6050 SDA             GPIO 21
-  MPU6050 SCL             GPIO 22
-  Touch pad 1             GPIO 25
-  Touch pad 2             GPIO 26
-  Touch pad 3             GPIO 27
-  Touch pad 4             GPIO 32
-  Instrument button       GPIO 33
+  
+| Signal | ESP32 pin |
+| :---: | :---: |
+| MPU6050 SDA | `GPIO 21` |
+| MPU6050 SCL | `GPIO 22` |
+| Touch pad 1 | `GPIO 25` |
+| Touch pad 2 | `GPIO 26` |
+| Touch pad 3 | `GPIO 27` |
+| Touch pad 4 | `GPIO 32` |
+| Instrument button | `GPIO 33` |
 
 The pin assignments are defined near the top of
 `firmware/esp32/AeroSynth_ESP32.ino` and can be changed to match another
